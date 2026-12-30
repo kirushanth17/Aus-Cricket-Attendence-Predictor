@@ -1,7 +1,10 @@
 # Dataset files
 data/raw/*
+!data/raw/.gitkeep
 data/interim/*
+!data/interim/.gitkeep
 data/processed/*
+!data/processed/.gitkeep
 
 # Python bytecode
 __pycache__/
@@ -28,6 +31,10 @@ htmlcov/
 
 # Jupyter
 .ipynb_checkpoints/
+
+# Model files
+models/*
+!models/.gitkeep
 
 # Local environment variables
 .env
